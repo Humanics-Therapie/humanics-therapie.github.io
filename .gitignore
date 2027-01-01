@@ -1,0 +1,13 @@
+# Zugangsdaten
+.env
+.env.*
+*.pem
+*.key
+
+# Systemdateien
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Programmbausteine
+node_modules/
